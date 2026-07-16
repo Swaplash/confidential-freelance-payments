@@ -1,0 +1,19 @@
+{
+  "name": "confidential-freelance-payments",
+  "version": "0.1.0",
+  "description": "Privacy-preserving freelance escrow on Avalanche using eERC",
+  "license": "MIT",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:fuji": "hardhat run scripts/deploy.js --network fuji"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.0"
+  },
+  "dependencies": {
+    "@avalabs/eerc-sdk": "^1.0.2"
+  }
+}

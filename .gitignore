@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.local
+artifacts/
+cache/
+typechain-types/
+*.db
+.next/
+out/
+dist/
+.DS_Store
+eerc-reference/
